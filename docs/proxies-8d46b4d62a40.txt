@@ -1,3 +1,5 @@
+tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275|2026-12-04T17:12:41
+tg://proxy?server=connect.streambaza.store&port=443&secret=ee09c69df396918fa5aab07ca9022f21966d2e6265626f6f2e7275|2026-12-04T09:07:40
 tg://proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665|2026-12-03T19:57:45
 tg://proxy?server=n5401db.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70|2026-12-03T08:38:34
 tg://proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574|2026-12-02T23:09:32
@@ -11,7 +13,6 @@ tg://proxy?server=nc9ad6b.lumenpost.top&port=443&secret=ee64d43c980c08b82856137a
 tg://proxy?server=45.15.168.132&port=443&secret=eeb93d36658e5f3e191a4ba13744e2ffb06d2e6265626f6f2e7275|2026-11-29T10:14:48
 tg://proxy?server=n7dd477.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70|2026-11-28T12:17:46
 tg://proxy?server=6.travobet.site&port=9443&secret=ee78db693a0d664a63b9f52b095314b2706d61782e7275|2026-11-28T10:31:51
-tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275|2026-11-28T10:08:43
 tg://proxy?server=vothernyasobachka.duckdns.org&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d766f746865726e7961736f626163686b612e6475636b646e732e6f7267|2026-11-27T05:30:27
 tg://proxy?server=7.travobet.site&port=9443&secret=ee78db693a0d664a63b9f52b095314b2706d61782e7275|2026-11-26T17:45:47
 tg://proxy?server=ndeaf10.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70|2026-11-25T15:56:01
@@ -24,7 +25,6 @@ tg://proxy?server=193.33.153.127&port=443&secret=eea339ca5cc76d3f7946a1356a63f09
 tg://proxy?server=62.113.104.219&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275|2026-11-24T06:23:27
 tg://proxy?server=31.128.47.140&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275|2026-11-24T06:23:27
 tg://proxy?server=n5983c5.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70|2026-11-23T15:55:27
-tg://proxy?server=mt-sw.alex-photo-notes.pl&port=443&secret=ee7747076fca6590cda4eb2cff3b4464ee7777772e676f6f676c652e636f6d|2026-11-22T20:15:39
 tg://proxy?server=n8bce97.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70|2026-11-21T12:17:44
 tg://proxy?server=n25dfae.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70|2026-11-11T16:25:10
 tg://proxy?server=fast.mtp.mom&port=443&secret=ee3f8a91c2d7e04b6a9f12c5e8370bd4aa786170692e6f7a6f6e2e7275|2026-06-22T11:13:17
